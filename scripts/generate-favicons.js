@@ -6,7 +6,7 @@ const fs = require('fs');
 const path = require('path');
 
 const SRC = path.join(__dirname, '../images/ris-logo.png');
-const OUT = path.join(__dirname, '..');
+const OUT = path.join(__dirname, '../favicons');
 
 const sizes = [
   { name: 'favicon-16x16.png',          size: 16  },
