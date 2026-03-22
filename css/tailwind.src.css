@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --ris-primary: #c41230;
+  --ris-primary-dark: #8b0000;
+  --ris-bg: #ffffff;
+  --ris-surface: #ffffff;
+  --ris-surface-muted: #fafafa;
+  --ris-text: #1a1a1a;
+  --ris-muted: #5a5a5a;
+  --ris-border: #e8e0e0;
+}
+
+[data-theme="slate"] {
+  --ris-primary: #b91c1c;
+  --ris-primary-dark: #7f1d1d;
+  --ris-bg: #f8fafc;
+  --ris-surface: #ffffff;
+  --ris-surface-muted: #f1f5f9;
+  --ris-text: #0f172a;
+  --ris-muted: #475569;
+  --ris-border: #e2e8f0;
+}
+
+body {
+  background: var(--ris-bg);
+  color: var(--ris-text);
+  font-family: Inter, "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.tw-shell {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 40px);
+}
+
+.tw-card {
+  border-radius: 12px;
+  border: 1px solid var(--ris-border);
+  background: var(--ris-surface);
+  box-shadow: 0 1px 4px rgba(17, 17, 17, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tw-card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(17, 17, 17, 0.12);
+}

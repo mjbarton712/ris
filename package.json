@@ -1,0 +1,22 @@
+{
+  "name": "ris",
+  "version": "1.0.0",
+  "description": "Retail Inventory Services marketing site",
+  "main": "index.js",
+  "scripts": {
+    "build:css": "tailwindcss -i ./css/tailwind.src.css -o ./css/tailwind.css --minify",
+    "dev:css": "tailwindcss -i ./css/tailwind.src.css -o ./css/tailwind.css --watch",
+    "build:favicons": "node scripts/generate-favicons.js",
+    "build": "npm run build:css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "sharp": "^0.34.5",
+    "tailwindcss": "^4.2.1",
+    "to-ico": "^1.1.5"
+  }
+}
